@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "tailwindcss";
+
+.gradient-text {
+  background: linear-gradient(45deg, #FF597B, #FF8E9E, #EEEEEE);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.bg-grid {
+  background-color: #886F6F;
+}
+
+.bg-grid2 {
+  background-color: #6C4A4A;
+}
+
+.bg-navbar {
+    background-color: #F3C5C5;
+ }
+
+.text-skill {
+  color : #6C4A4A;
+  
+}
+
+.bg-main{
+    background-color: #1E201E;
+}
+
+@keyframes spin-slow {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 3s linear infinite;
+}
+
+/* Alternatif dengan border glow */
+@keyframes border-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(99, 102, 241, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(99, 102, 241, 0.6);
+  }
+}
+
+.hover-glow {
+  animation: border-glow 2s ease-in-out infinite;
+}
+
